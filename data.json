@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "firstName": "Emily",
+      "lastName": "Johnson",
+      "email": "emily.johnson@x.dummyjson.com",
+      "phone": "+81 965-431-5821",
+      "birthDate": "1996-5-30",
+      "image": "https://dummyjson.com/icon/emilys/128",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "firstName": "Michael",
+      "lastName": "Williams",
+      "email": "michael.williams@x.dummyjson.com",
+      "phone": "+49 258-627-6644",
+      "birthDate": "1989-8-10",
+      "image": "https://dummyjson.com/icon/michaelw/128",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "firstName": "Mia",
+      "lastName": "Rodriguez",
+      "email": "mia.rodriguez@x.dummyjson.com",
+      "phone": "+91 607-295-6448",
+      "birthDate": "2002-4-20",
+      "image": "https://dummyjson.com/icon/miar/128",
+      "role": "moderator"
+    },
+    {
+      "id": "4",
+      "firstName": "Noah",
+      "lastName": "Hernandez",
+      "email": "noah.hernandez@x.dummyjson.com",
+      "phone": "+61 260-824-4986",
+      "birthDate": "1986-10-20",
+      "image": "https://dummyjson.com/icon/noahh/128",
+      "role": "moderator"
+    },
+    {
+      "id": "5",
+      "firstName": "Addison",
+      "lastName": "Wright",
+      "email": "addison.wright@x.dummyjson.com",
+      "phone": "+1 458-853-7877",
+      "birthDate": "1997-8-25",
+      "image": "https://dummyjson.com/icon/addisonw/128",
+      "role": " user"
+    },
+    {
+      "id": "6",
+      "firstName": "Henry",
+      "lastName": "Hill",
+      "email": "henry.hill@x.dummyjson.com",
+      "phone": "+92 933-608-5081",
+      "birthDate": "1991-2-12",
+      "image": "https://dummyjson.com/icon/henryh/128",
+      "role": " user"
+    }
+  ]
+}
